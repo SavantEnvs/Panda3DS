@@ -1,0 +1,9 @@
+project: savantenvs/Panda3DS
+target: rom_3dsx
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/rom_3dsx/testsuite
+cmds:
+  - cmd: /mayhem/rom_3dsx @@
+    afl: true
+    timeout: 10

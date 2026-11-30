@@ -1,0 +1,9 @@
+project: savantenvs/Panda3DS
+target: rom_elf
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/rom_elf/testsuite
+cmds:
+  - cmd: /mayhem/rom_elf @@
+    afl: true
+    timeout: 10

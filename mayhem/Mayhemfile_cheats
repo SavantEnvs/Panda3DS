@@ -1,0 +1,9 @@
+project: savantenvs/Panda3DS
+target: cheats
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cheats/testsuite
+cmds:
+  - cmd: /mayhem/cheats @@
+    afl: true
+    timeout: 10
